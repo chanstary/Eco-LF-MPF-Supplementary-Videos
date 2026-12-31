@@ -1,6 +1,6 @@
-# Eco-LF-MPF: Supplementary Videos and Paired-Run Data
+# Eco-LF-MPF: Supplementary Videos
 
-Supplementary materials for *"Eco-LF-MPF: Hierarchical eco-driving motion planning for heterogeneous lane-free traffic at signalized intersection approaches"*.
+Supplementary videos for *"Eco-LF-MPF: Hierarchical eco-driving motion planning for heterogeneous lane-free traffic at signalized intersection approaches"*.
 
 ## Contents
 
@@ -18,7 +18,6 @@ Supplementary materials for *"Eco-LF-MPF: Hierarchical eco-driving motion planni
 | **Peer-review videos** | Video R1 | Observed vs. simulated mixed-traffic corridor (Chennai, 100 m moving window) | [Video_R1_Chennai_Corridor_Real_vs_Sim.mp4](reviewer_only_videos/Video_R1_Chennai_Corridor_Real_vs_Sim.mp4) |
 | | Video R2 | Individual filtering trajectory comparison for Chennai Motorcycle 630 | [Video_R2_Chennai_Moto630_Filtering.mp4](reviewer_only_videos/Video_R2_Chennai_Moto630_Filtering.mp4) |
 | | Video R3 | Continuous lateral adjustments during filtering for Chennai Motorcycle 789 | [Video_R3_Chennai_Moto789_Weaving.mp4](reviewer_only_videos/Video_R3_Chennai_Moto789_Weaving.mp4) |
-| **Paired-run data** | Table S1 | Run-level metrics for all ten paired runs behind Appendix D Table D2 | [Table_S1.csv](Table_S1.csv) |
 
 > **Tip:** GitHub does not always stream large `.mp4` files inline; click **View raw** or the download icon on any video page to play locally.
 
@@ -85,15 +84,3 @@ Mixed-traffic corridor and two individual motorcycles from Chennai (Kanagaraj et
 - [Video R1](reviewer_only_videos/Video_R1_Chennai_Corridor_Real_vs_Sim.mp4)
 - [Video R2](reviewer_only_videos/Video_R2_Chennai_Moto630_Filtering.mp4)
 - [Video R3](reviewer_only_videos/Video_R3_Chennai_Moto789_Weaving.mp4)
-
-## Ten-Run Summary Data (Table S1)
-
-[Table_S1.csv](Table_S1.csv) provides the individual paired-run metrics across all ten runs summarized as mean ± SD in Appendix D Table D2:
-
-| Scheme | Throughput (PCU/green) | Matched delay (s) | Fuel (mL/km) | CO₂ (g/km) | NOₓ (mg/km) | Car mismatch (%) |
-| --- | :---: | :---: | :---: | :---: | :---: | :---: |
-| LB-M | 50.52 ± 1.58 | 127.5 ± 12.0 | 168.7 ± 9.4 | 377.5 ± 16.2 | 162.2 ± 4.0 | 11.88 ± 2.96 |
-| LB-Eco | 50.42 ± 1.36 | 127.5 ± 12.2 | 165.0 ± 9.4 | 372.4 ± 17.5 | 158.8 ± 4.8 | 11.32 ± 2.84 |
-| LB-5L | 55.70 ± 1.33 | 110.6 ± 8.4 | 143.5 ± 5.7 | 331.9 ± 10.0 | 147.6 ± 2.6 | 1.38 ± 0.92 |
-| LF-MPF | 62.67 ± 1.76 | 80.1 ± 7.3 | 112.9 ± 4.8 | 288.4 ± 9.5 | 140.9 ± 2.5 | 0.03 ± 0.06 |
-| **Eco-LF-MPF** | **65.47 ± 1.66** | **63.4 ± 6.4** | **103.9 ± 2.9** | **262.4 ± 7.6** | **129.4 ± 2.1** | **0.01 ± 0.04** |
